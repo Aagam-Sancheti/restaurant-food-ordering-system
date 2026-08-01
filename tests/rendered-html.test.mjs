@@ -52,7 +52,8 @@ test("ships MEDO-specific source and assets without starter residue", async () =
   assert.match(page, /aria-modal="true"/);
   assert.match(page, /aria-controls="mobile-navigation"/);
   assert.match(page, /window\.innerWidth > 1180/);
-  assert.match(layout, /generateMetadata/);
+  assert.match(layout, /export const metadata/);
+  assert.doesNotMatch(layout, /next\/headers/);
   assert.match(layout, /\/og\.png/);
   assert.match(packageJson, /"motion"/);
   assert.match(packageJson, /"lucide-react"/);
@@ -72,4 +73,13 @@ test("ships MEDO-specific source and assets without starter residue", async () =
   ]);
 
   await assert.rejects(access(new URL("../app/_sites-preview", import.meta.url)));
+});
+
+test("exports a branded 404 page", async () => {
+  const html = await readFile(new URL("../dist/client/404.html", import.meta.url), "utf8");
+
+  assert.match(html, /This page/i);
+  assert.match(html, /got eaten/i);
+  assert.match(html, /Back to MEDO/i);
+  assert.match(html, /not-found-page/);
 });

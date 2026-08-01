@@ -43,6 +43,21 @@ npm run lint
 npm run typecheck
 ```
 
+## Deploy to Cloudflare for free
+
+This project exports to static files and the production Wrangler configuration
+contains no Worker script, database, storage, Images, AI or other service
+bindings. Requests are served through Cloudflare Workers Static Assets.
+
+```bash
+npm run deploy:cloudflare:dry-run
+npm run deploy:cloudflare
+```
+
+The default canonical URL is `https://www.medo-food.workers.dev`. If you later
+attach a custom domain, set `SITE_URL` to its full HTTPS URL while building.
+Buying or renewing that custom domain is separate from this free deployment.
+
 ## Production checklist
 
 The content is a polished commercial concept, not a deployed restaurant listing. Before a real launch:
