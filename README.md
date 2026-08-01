@@ -14,6 +14,15 @@ A modern, responsive, and interactive fast-food website and ordering concept for
 - Optimized WebP image assets
 - Fast, Cloudflare-compatible vinext output
 
+## Screenshots
+
+<div align="center">
+  <img src="docs/images/screenshot-1.png" alt="Screenshot 1" width="45%" />
+  <img src="docs/images/screenshot-2.png" alt="Screenshot 2" width="45%" />
+  <img src="docs/images/screenshot-3.png" alt="Screenshot 3" width="45%" />
+  <img src="docs/images/screenshot-4.png" alt="Screenshot 4" width="45%" />
+</div>
+
 ## Tech Stack
 
 - React 19 + TypeScript
