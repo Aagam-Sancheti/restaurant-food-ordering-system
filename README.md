@@ -1,76 +1,64 @@
-# MEDO food
+# Restaurant Food Ordering System (MEDO Food)
 
-A portfolio-grade fast-food website concept for **MEDO food**, built around bold editorial art direction, original food photography, bilingual English/Albanian controls and a restrained motion system.
+A modern, responsive, and interactive fast-food website and ordering concept for **MEDO food**. It features a bold editorial art direction, high-quality food photography, bilingual English/Albanian controls, and a restrained motion system.
 
-## What is included
+## Features
 
 - Responsive single-page restaurant experience
-- English and Albanian interface toggle
+- Bilingual interface (English and Albanian toggle)
 - Filterable menu with euro pricing and dietary badges
-- Interactive heat selector
-- Mobile navigation and touch-friendly menu rail
-- Reduced-motion support and visible keyboard focus
-- Site-specific title, social card, favicon and metadata
-- Original AI-generated food imagery stored locally as optimized WebP assets
-- Cloudflare-compatible vinext output
+- Interactive heat level selector for menu items
+- Mobile-friendly navigation and touch-optimized menu rail
+- Accessibility focused: reduced-motion support and visible keyboard focus
+- SEO ready: site-specific title, social card, favicon, and metadata
+- Optimized WebP image assets
+- Fast, Cloudflare-compatible vinext output
 
-## Stack
+## Tech Stack
 
 - React 19 + TypeScript
 - vinext / Vite
 - Motion for React
 - Lucide icons
 - Barlow Condensed + Inter Variable typography
-- CSS with no component framework
+- Custom CSS without bloated component frameworks
 
-## Run locally
+## Local Development
 
 Requires Node.js `>=22.13.0`.
 
 ```bash
+# Install dependencies
 npm install
+
+# Start development server
 npm run dev
 ```
 
-The local site is available at `http://localhost:3000` by default.
+The local development server will be available at `http://localhost:3000`.
 
-## Validate
+## Building and Validation
 
 ```bash
+# Build the production application
 npm run build
+
+# Run tests
 npm test
+
+# Linting and Typechecking
 npm run lint
 npm run typecheck
 ```
 
-## Deploy to Cloudflare for free
+## Deployment
 
-This project exports to static files and the production Wrangler configuration
-contains no Worker script, database, storage, Images, AI or other service
-bindings. Requests are served through Cloudflare Workers Static Assets.
+This project exports static files. Requests are served through Cloudflare Workers Static Assets.
 
 ```bash
+# Dry run deployment
 npm run deploy:cloudflare:dry-run
+
+# Deploy to Cloudflare
 npm run deploy:cloudflare
 ```
-
-The default canonical URL is `https://www.medo-food.workers.dev`. If you later
-attach a custom domain, set `SITE_URL` to its full HTTPS URL while building.
-Buying or renewing that custom domain is separate from this free deployment.
-
-## Production checklist
-
-The content is a polished commercial concept, not a deployed restaurant listing. Before a real launch:
-
-1. Remove the visible portfolio-concept label after confirming the physical address, opening hours and social handle.
-2. Confirm every menu item, price and ingredient with the restaurant.
-3. Replace or approve the allergen notice with the operator's legal wording.
-4. Connect the primary ordering path to the restaurant's real phone, delivery partner or checkout.
-5. Add analytics, Search Console and final local-business structured data only after the business details are verified.
-6. Run a final accessibility, performance and cross-browser pass against the production domain.
-
-## Asset notes
-
-The four food photographs and `public/og.png` were generated specifically for MEDO food. Interface icons come from Lucide (ISC license). Barlow Condensed is distributed under the SIL Open Font License. Motion is MIT licensed.
-
-Do not reuse another restaurant's logo, photography or branded artwork in this project.
